@@ -1,0 +1,13 @@
+<html>
+<head><title>DS Snow</title></head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var numflakes=opener.p_numflakes;
+var speed=opener.p_speed;
+var flakesize=opener.p_flakesize;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_Snow.js"></script>
+</body>
+</html>

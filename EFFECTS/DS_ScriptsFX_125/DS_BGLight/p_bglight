@@ -1,0 +1,20 @@
+<html>
+<head>
+<title>
+DS BGLight
+</title>
+</head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var size=opener.p_size;
+var type=opener.p_type;
+var distance=opener.p_distance;
+var speedx=opener.p_speedx;
+var speedy=opener.p_speedy;
+var interactive=opener.p_interactive;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_BGLight.js"></script>
+</body>
+</html>

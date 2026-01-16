@@ -1,0 +1,47 @@
+<html>
+<head><title>DS Explode</title></head>
+<body  bgcolor="295079">
+
+<script language="JavaScript">
+var author="www.dseffects.com";
+var image1=opener.p_image1;
+var posx1=opener.p_posx1;
+var posy1=opener.p_posy1;
+var reglink1=opener.p_reglink1;
+var regtarget1=opener.p_regtarget1;
+var image2=opener.p_image2;
+var posx2=opener.p_posx2;
+var posy2=opener.p_posy2;
+var reglink2=opener.p_reglink2;
+var regtarget2=opener.p_regtarget2;
+var image3=opener.p_image3;
+var posx3=opener.p_posx3;
+var posy3=opener.p_posy3;
+var reglink3=opener.p_reglink3;
+var regtarget3=opener.p_regtarget3;
+var image4=opener.p_image4;
+var posx4=opener.p_posx4;
+var posy4=opener.p_posy4;
+var reglink4=opener.p_reglink4;
+var regtarget4=opener.p_regtarget4;
+var image5=opener.p_image5;
+var posx5=opener.p_posx5;
+var posy5=opener.p_posy5;
+var reglink5=opener.p_reglink5;
+var regtarget5=opener.p_regtarget5;
+var image6=opener.p_image6;
+var posx6=opener.p_posx6;
+var posy6=opener.p_posy6;
+var reglink6=opener.p_reglink6;
+var regtarget6=opener.p_regtarget6;
+
+var speed=opener.p_speed;
+var numxslices=opener.p_numxslices;
+var numyslices=opener.p_numyslices;
+var pause=opener.p_pause;
+var intensity=opener.p_intensity;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_Explode.js"></script>
+</body>
+</html>

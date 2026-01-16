@@ -1,0 +1,13 @@
+<html>
+<head><title>DS Stars</title></head>
+<body  bgcolor="000000">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var numstars=opener.p_numstars;
+var direction=opener.p_direction;
+var speed=opener.p_speed;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_Stars.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<html>
+<head>
+<title>Tours Gallery</title>
+
+<style>
+body {
+    margin: 0;
+    background: #295079;
+    color: white;
+    font-family: Arial;
+}
+
+.header {
+    text-align: center;
+    padding: 10px;
+}
+
+.gallery-box {
+    height: 80vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 15px;
+}
+
+.gallery-box img {
+    display: block;
+    width: 200px;
+    margin: 15px auto;
+    border: 3px solid white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery-box img:hover {
+    transform: scale(1.05);
+}
+
+/* Fullscreen viewer */
+.viewer {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.viewer img {
+    max-width: 90%;
+    max-height: 90%;
+    border: 5px solid white;
+}
+</style>
+
+<script>
+function showImage(src) {
+    document.getElementById("bigImg").src = src;
+    document.getElementById("viewer").style.display = "flex";
+}
+
+function closeViewer() {
+    document.getElementById("viewer").style.display = "none";
+}
+</script>
+</head>
+
+<body>
+
+<div class="header">
+    <a href="../index.htm">
+        <img src="indexBLK.gif" width="80">
+    </a>
+    <h2>Tours Photo Gallery</h2>
+    <p>Click any photo to view full size</p>
+</div>
+
+<div class="gallery-box">
+    <img src="pic1.jpg" onclick="showImage(this.src)">
+    <img src="pic2.jpg" onclick="showImage(this.src)">
+    <img src="pic3.jpg" onclick="showImage(this.src)">
+    <img src="pic4.jpg" onclick="showImage(this.src)">
+    <img src="pic5.jpg" onclick="showImage(this.src)">
+    <img src="pic6.jpg" onclick="showImage(this.src)">
+    <img src="pic7.jpg" onclick="showImage(this.src)">
+    <img src="pic8.jpg" onclick="showImage(this.src)">
+    <img src="pic9.jpg" onclick="showImage(this.src)">
+    <img src="pic10.jpg" onclick="showImage(this.src)">
+	<img src="pic11.jpg" onclick="showImage(this.src)">
+    <img src="pic12.jpg" onclick="showImage(this.src)">
+    <img src="pic13.jpg" onclick="showImage(this.src)">
+    <img src="pic14.jpg" onclick="showImage(this.src)">
+    <img src="pic15.jpg" onclick="showImage(this.src)">
+    <img src="pic16.jpg" onclick="showImage(this.src)">
+    <img src="pic17.jpg" onclick="showImage(this.src)">
+    <img src="pic18.jpg" onclick="showImage(this.src)">
+    <img src="pic19.jpg" onclick="showImage(this.src)">
+    <img src="pic20.jpg" onclick="showImage(this.src)">
+	<img src="pic21.jpg" onclick="showImage(this.src)">
+    <img src="pic22.jpg" onclick="showImage(this.src)">
+    <img src="pic23.jpg" onclick="showImage(this.src)">
+    <img src="pic24.jpg" onclick="showImage(this.src)">
+    <img src="pic25.jpg" onclick="showImage(this.src)">
+    <img src="pic26.jpg" onclick="showImage(this.src)">
+    <img src="pic27.jpg" onclick="showImage(this.src)">
+    <img src="pic28.jpg" onclick="showImage(this.src)">
+    <img src="pic29.jpg" onclick="showImage(this.src)">
+    <img src="pic30.jpg" onclick="showImage(this.src)">
+	<img src="pic31.jpg" onclick="showImage(this.src)">
+    <img src="pic32.jpg" onclick="showImage(this.src)">
+    <img src="pic33.jpg" onclick="showImage(this.src)">
+    <img src="pic34.jpg" onclick="showImage(this.src)">
+    <img src="pic35.jpg" onclick="showImage(this.src)">
+    <img src="pic36.jpg" onclick="showImage(this.src)">
+    <img src="pic37.jpg" onclick="showImage(this.src)">
+    <img src="pic38.jpg" onclick="showImage(this.src)">
+    <img src="pic39.jpg" onclick="showImage(this.src)">
+    
+	
+</div>
+
+<!-- Fullscreen viewer -->
+<div class="viewer" id="viewer" onclick="closeViewer()">
+    <img id="bigImg">
+</div>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<html>
+<head><title>DS SinusScroll</title></head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var text=opener.p_text;
+var textfont=opener.p_textfont;
+var textstyle=opener.p_textstyle;
+var textsize=opener.p_textsize;
+var textcolor=opener.p_textcolor;
+var posx=opener.p_posx;
+var posy=opener.p_posy;
+var direction=opener.p_direction;
+var amplitude=opener.p_amplitude;
+var rate=opener.p_rate;
+var speed=opener.p_speed;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_SinusScroll.js"></script>
+</body>
+</html>

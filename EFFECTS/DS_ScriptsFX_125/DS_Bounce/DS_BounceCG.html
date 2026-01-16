@@ -1,0 +1,218 @@
+<html>
+<head>
+<title>DS Bounce code generator</title>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Begin
+var v="";
+bn=navigator.appName;
+bv=parseInt(navigator.appVersion);
+if(bn=="Netscape"){
+   if(bv==4)
+	  v="n4";
+}
+if(v=="n4"){
+	alert('HTML Code Generator does not work in Netscape 4,\nplease use Internet Explorer or a new version of Netscape.');
+}
+var p_speedx;
+var p_speedy;
+var p_startxpos;
+var p_startypos;
+var p_startxdir;
+var p_startydir;
+var p_regkey;
+var p_reglink;
+var p_regtarget;
+var p_image;
+function ts(form){
+if(v!="n4"){
+
+p_speedx=form.speedx.value;
+p_speedy=form.speedy.value;
+p_startxpos=form.startxpos.value;
+p_startypos=form.startypos.value;
+p_startxdir=form.startxdir.value;
+p_startydir=form.startydir.value;
+
+p_regkey=form.regkey.value;
+p_reglink=form.reglink.value;
+p_regtarget=form.regtarget.value;
+
+gh(form);
+open("p_bounce","TestScript","resizable=yes,status=yes");
+}
+}
+function dh(form){
+form.hta.value="";
+}
+function gh(form){
+if(v!="n4"){
+
+var timage=form.pimage.value.substring(form.pimage.value.lastIndexOf("\\")+1);
+if(form.pimage.value=="")
+	p_image=form.image.value;
+else if(timage!=form.image.value){
+	okImg(form);
+	p_image=form.pimage.value;
+	}
+else
+	p_image=form.pimage.value;
+
+
+form.hta.value="";
+var t="<script language=\"JavaScript\">\r\n";
+	t+="var author=\"www.dseffects.com\";\r\n";
+	t+="var image=\""+form.image.value+"\";\r\n";
+	t+="var startxpos=\""+form.startxpos.value+"\";\r\n";
+	t+="var startypos=\""+form.startypos.value+"\";\r\n";
+	t+="var startxdir=\""+form.startxdir.value+"\";\r\n";
+	t+="var startydir=\""+form.startydir.value+"\";\r\n";
+	t+="var speedx=\""+form.speedx.value+"\";\r\n";
+	t+="var speedy=\""+form.speedy.value+"\";\r\n";
+	t+="var regkey=\""+form.regkey.value+"\";\r\n";
+	t+="var reglink=\""+form.reglink.value+"\";\r\n";
+	t+="var regtarget=\""+form.regtarget.value+"\";\r\n";
+	t+="</script>\r\n";
+	t+="<script src=\"DS_Bounce.js\"></script>";
+form.hta.value=t;
+}
+}
+
+var noImg="Only JPEG (JPG) and GIF image files are supported.\r\nPlease select a different file.";
+
+  function okImg(form){
+
+  if(form.pimage.value!=""){
+  	var t=form.pimage.value;
+  	var ext=t.substring(t.lastIndexOf(".")+1);
+  	if(ext=="jpg" || ext=="gif"){form.image.value=form.pimage.value.substring(form.pimage.value.lastIndexOf("\\")+1);}
+  	else{alert(noImg);return;}
+  }
+  alert("Remember to copy the file: "+form.image.value+"\r\ninto the same directory of your HTML page\r\nelse the script will not work");
+
+  }
+// End -->
+</SCRIPT>
+<STYLE TYPE="text/css">
+{FONT-FAMILY: helvetica; FONT-SIZE: 13px; FONT-WEIGHT: bold;}
+</STYLE>
+</head>
+<BODY BACKGROUND="../../images/bg1.gif" BGCOLOR="#295079" TEXT="#ffffff" VLINK="#ff8000" ALINK="#00ff00" LINK="#ffff00">
+<CENTER>
+<FONT COLOR="ffbf00" SIZE="+3"><B>DS Bounce</B></FONT><BR>
+<FONT COLOR="00ff00" SIZE="+2">Code Generator</FONT>
+<P><BR>
+<FORM ACTION="">
+<TABLE>
+<tr>
+<td><FONT COLOR="ffff00">Image</FONT></td>
+</td>
+<td>
+ <input type="text" size="20" name="image" value="pic.gif" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg(this.form);" TITLE="Apply the image chosen with 'Browse'">
+
+
+</td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Start X Position</FONT></td>
+    <td>
+<input type="text" size="4" name="startxpos" value="10">
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Start Y Position</FONT></td>
+    <td>
+	<input type="text" size="4" name="startypos" value="10">
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Start X Direction</FONT></td>
+    <td>
+	    <select name="startxdir">
+	   	    	<option value="left">left
+	   	    	<option value="right" selected>right
+	    </select>
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Start Y Direction</FONT></td>
+    <td>
+	    <select name="startydir">
+	   	    	<option value="up">up
+	   	    	<option value="down" selected>down
+	    </select>
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Speed X</FONT></td>
+    <td>
+    <select name="speedx">
+		<option value="0">0
+		<option value="1">1
+		<option value="2">2
+		<option value="3">3
+		<option value="4">4
+		<option value="5">5
+		<option value="6">6
+		<option value="7">7
+	    	<option value="8" selected>8
+	    	<option value="9">9
+	    	<option value="10">10
+    </select>
+    </td>
+</tr>
+
+<tr>
+    <td><FONT COLOR="ffff00">Speed Y</FONT></td>
+    <td>
+    <select name="speedy">
+		<option value="0">0
+		<option value="1">1
+		<option value="2">2
+		<option value="3">3
+		<option value="4">4
+		<option value="5">5
+		<option value="6" selected>6
+		<option value="7">7
+	    	<option value="8">8
+	    	<option value="9">9
+	    	<option value="10">10
+    </select>
+    </td>
+</tr>
+<tr>
+   <TD><FONT COLOR="ff0000"><b>Registration Key</b></FONT></TD>
+   <TD><input type="text" size="30" name="regkey" value="" TITLE="Insert code to remove the credits"></TD>
+</TR>
+<tr>
+   <TD><FONT COLOR="ff0000"><b>URL Link</b></FONT></TD>
+   <TD><input type="text" size="30" name="reglink" value="" TITLE="Insert URL link"></TD>
+</TR>
+<tr>
+   <TD><FONT COLOR="ff0000"><b>URL Target</b></FONT></TD>
+   <TD><input type="text" size="30" name="regtarget" value="" TITLE="Insert URL target"></TD>
+</TR>
+</TABLE>
+<P>
+The parameters in <FONT COLOR="ff0000"><B>red</B></FONT> are availables only in the registered version
+<P>
+<input type="Button" value="Test Script" onClick="ts(this.form);">
+<input type="Reset" value="Reset" onClick="dh(this.form);">
+<input type="Button" value="Generate HTML code" onClick="gh(this.form);">
+<input type="button" onClick="this.form.hta.focus();this.form.hta.select()" value="Select All" ><br>
+<BR>
+<textarea name="hta" Rows=11 Cols=50 TITLE="ctrl+c to copy, ctrl+v to paste"></textarea>
+<P>
+<CENTER>
+Copy and paste this HTML code in your HTML page and then copy<BR>
+the <FONT COLOR="7fff7f">DS_Bounce.js</FONT> file into the same directory of your HTML page.
+<P>
+<A HREF="DS_Bounce.html">Back</A>
+</P>
+<HR ALIGN="center" SIZE="2" WIDTH="90%">
+<FONT SIZE="-1">Copyright © DS Effects - All Rights Reserved</FONT>
+</FORM>
+</center>
+</body>
+</html>

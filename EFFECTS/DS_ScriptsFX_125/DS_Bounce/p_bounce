@@ -1,0 +1,19 @@
+<html>
+<head><title>DS Bounce</title></head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var image=opener.p_image;
+var startxpos=opener.p_startxpos;
+var startypos=opener.p_startypos;
+var startxdir=opener.p_startxdir;
+var startydir=opener.p_startydir;
+var speedx=opener.p_speedx;
+var speedy=opener.p_speedy;
+var regkey=opener.p_regkey;
+var reglink=opener.p_reglink;
+var regtarget=opener.p_regtarget;
+</script>
+<script src="DS_Bounce.js"></script>
+</body>
+</html>

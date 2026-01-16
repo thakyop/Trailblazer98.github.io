@@ -1,0 +1,154 @@
+<html>
+<head>
+<title>DS BGScroll code generator</title>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Begin
+var v="";
+bn=navigator.appName;
+bv=parseInt(navigator.appVersion);
+if(bn=="Netscape"){
+   if(bv==4)
+	  v="n4";
+}
+if(v=="n4"){
+	alert('HTML Code Generator does not work in Netscape 4,\nplease use Internet Explorer or a new version of Netscape.');
+}
+var p_speed;
+var p_background;
+var p_interactive;
+var p_direction;
+var p_regkey;
+function ts(form){
+if(v!="n4"){
+gh(form);
+p_interactive=form.interactive.value;
+p_speed=form.speed.value;
+p_direction=form.direction.value;
+p_regkey=form.regkey.value;
+open("p_bgscroll","TestScript","resizable=yes,status=yes");
+}
+}
+function dh(form){
+form.hta.value="";
+}
+function gh(form){
+if(v!="n4"){
+var timage=form.pimage.value.substring(form.pimage.value.lastIndexOf("\\")+1);
+if(form.pimage.value=="")
+	p_background=form.background.value;
+else if(timage!=form.background.value){
+	okImg(form);
+	p_background=form.pimage.value;
+	}
+else
+	p_background=form.pimage.value;
+form.hta.value="";
+var t="<script language=\"JavaScript\">\r\n";
+	t+="var author=\"www.dseffects.com\";\r\n";
+	t+="var background=\""+form.background.value+"\";\r\n";
+	t+="var speed=\""+form.speed.value+"\";\r\n";
+	t+="var direction=\""+form.direction.value+"\";\r\n";
+	t+="var interactive=\""+form.interactive.value+"\";\r\n";
+	t+="var regkey=\""+form.regkey.value+"\";\r\n";
+	t+="</script>\r\n";
+	t+="<script src=\"DS_BGScroll.js\"></script>";
+form.hta.value=t;
+}
+}
+var noImg="Only JPEG (JPG) and GIF image files are supported.\r\nPlease select a different file.";
+
+  function okImg(form){
+  if(form.pimage.value!=""){
+  	var t=form.pimage.value;
+  	var ext=t.substring(t.lastIndexOf(".")+1);
+  	if(ext=="jpg" || ext=="gif"){form.background.value=form.pimage.value.substring(form.pimage.value.lastIndexOf("\\")+1);}
+  	else{alert(noImg);return;}
+  }
+  alert("Remember to copy the file: "+form.background.value+"\r\ninto the same directory of your HTML page\r\nelse the script will not work");
+
+  }
+
+// End -->
+</SCRIPT>
+
+<STYLE TYPE="text/css">
+{FONT-FAMILY: helvetica; FONT-SIZE: 13px; FONT-WEIGHT: bold;}
+</STYLE>
+</head>
+<BODY BACKGROUND="../../images/bg1.gif" BGCOLOR="#295079" TEXT="#ffffff" VLINK="#ff8000" ALINK="#00ff00" LINK="#ffff00">
+<CENTER>
+<FONT COLOR="ffbf00" SIZE="+3"><B>DS BGScroll</B></FONT><BR>
+<FONT COLOR="00ff00" SIZE="+2">Code Generator</FONT>
+<P><BR>
+<FORM ACTION="">
+<TABLE>
+<tr>
+<td><FONT COLOR="ffff00">Background</FONT></td>
+</td>
+<td>
+ <input type="text" size="20" name="background" value="pic.gif" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg(this.form);" TITLE="Apply the image chosen with 'Browse'">
+</td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Speed</FONT></td>
+    <td>
+    <select name="speed">
+	    	<option value="1">1
+	    	<option value="2" selected>2
+	    	<option value="3">3
+	    	<option value="4">4
+    </select>
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Direction</FONT></td>
+    <td>
+	    <select name="direction">
+	   	    	<option value="up" selected>Up
+	   	    	<option value="down">Down
+	   	    	<option value="left">Left
+	   	    	<option value="right">Right
+	   	    	<option value="upleft">Up-Left
+			    <option value="upright">Up-Right
+				<option value="downleft">Down-Left
+	   	    	<option value="downright">Down-Right
+	    </select>
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Interactive</FONT></td>
+    <td>
+    <select name="interactive">
+	    	<option value="yes" selected>Yes
+	    	<option value="no">No
+    </select>
+    </td>
+</tr>
+<tr>
+   <TD><FONT COLOR="ff0000"><b>Registration Key</b></FONT></TD>
+   <TD><input type="text" size="30" name="regkey" value="" TITLE="Insert code to remove the credits"></TD>
+</TR>
+</TABLE>
+<P>
+
+<input type="Button" value="Test Script" onClick="ts(this.form);">
+<input type="Reset" value="Reset" onClick="dh(this.form);">
+<input type="Button" value="Generate HTML code" onClick="gh(this.form);">
+<input type="button" onClick="this.form.hta.focus();this.form.hta.select()" value="Select All" ><br>
+<BR>
+<textarea name="hta" Rows=8 Cols=50 TITLE="ctrl+c to copy, ctrl+v to paste"></textarea>
+<P>
+<CENTER>
+Copy and paste this HTML code in your HTML page and then copy<BR>
+the <FONT COLOR="7fff7f">DS_BGScroll.js</FONT> file into the same directory of your HTML page.
+<P>
+<A HREF="DS_BGScroll.html">Back</A>
+</P>
+<HR ALIGN="center" SIZE="2" WIDTH="90%">
+<FONT SIZE="-1">Copyright © DS Effects - All Rights Reserved</FONT>
+</FORM>
+</center>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<html>
+<HEAD><TITLE>DS TypeWriter - ScriptsFX</TITLE></HEAD>
+<body bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var regkey=opener.p_regkey;;
+var posx=opener.p_posx;
+var posy=opener.p_posy;
+var speed=opener.p_speed;
+var textstyle=opener.p_textstyle;
+var textcolor=opener.p_textcolor;
+var textfont=opener.p_textfont;
+var textsize=opener.p_textsize;
+var twloop=opener.p_twloop;
+var text=opener.p_text;
+</script>
+<script src="DS_TypeWriter.js"></script>
+</body>
+</html>

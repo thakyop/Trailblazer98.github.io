@@ -1,0 +1,16 @@
+<html>
+<title>
+DS FireWorks
+</title>
+</head>
+<body  bgcolor="002040">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var numparticles=opener.p_numparticles;
+var speed=opener.p_speed;
+var intensity=opener.p_intensity;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_FireWorks.js"></script>
+</body>
+</html>

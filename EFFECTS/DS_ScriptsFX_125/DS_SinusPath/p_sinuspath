@@ -1,0 +1,16 @@
+<html>
+<head><title>DS SinusPath</title></head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var image=opener.p_image;
+var distance=opener.p_distance;
+var speedx=opener.p_speedx;
+var speedy=opener.p_speedy;
+var regkey=opener.p_regkey;
+var reglink=opener.p_reglink;
+var regtarget=opener.p_regtarget;
+</script>
+<script src="DS_SinusPath.js"></script>
+</body>
+</html>

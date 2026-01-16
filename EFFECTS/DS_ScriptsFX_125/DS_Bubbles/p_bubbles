@@ -1,0 +1,17 @@
+<html>
+<head>
+<title>
+DS Bubbles
+</title>
+</head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var numbubbles=opener.p_numbubbles;
+var speed=opener.p_speed;
+var bubblecolor=opener.p_bubblecolor;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_Bubbles.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<html>
+<head><title>DS BGFade</title></head>
+<body  bgcolor="295079">
+
+<script language="JavaScript">
+var author="www.dseffects.com";
+var image1=opener.p_image1;
+var image2=opener.p_image2;
+var image3=opener.p_image3;
+var image4=opener.p_image4;
+var image5=opener.p_image5;
+var image6=opener.p_image6;
+var pause=opener.p_pause;
+var speed=opener.p_speed;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_BGFade.js"></script>
+</body>
+</html>

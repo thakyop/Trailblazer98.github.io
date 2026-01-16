@@ -1,0 +1,15 @@
+<html>
+<head><title>DS BGWave</title></head>
+<body  bgcolor="295079">
+<script language="JavaScript">
+var author="www.dseffects.com";
+var image=opener.p_image;
+var frequency=opener.p_frequency;
+var strength=opener.p_strength;
+var lightstrength=opener.p_lightstrength;
+var speed=opener.p_speed;
+var regkey=opener.p_regkey;
+</script>
+<script src="DS_BGWave.js"></script>
+</body>
+</html>

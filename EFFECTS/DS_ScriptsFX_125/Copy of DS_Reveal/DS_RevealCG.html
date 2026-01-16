@@ -1,0 +1,485 @@
+<html>
+<head>
+<title>DS Reveal code generator</title>
+<SCRIPT LANGUAGE="JavaScript">
+<!-- Begin
+var v="";
+bn=navigator.appName;
+bv=parseInt(navigator.appVersion);
+if(bn=="Netscape"){
+   if(bv==4)
+	  v="n4";
+}
+if(v=="n4"){
+	alert('HTML Code Generator does not work in Netscape 4,\nplease use Internet Explorer or a new version of Netscape.');
+}
+
+
+
+var posx;
+var posy;
+var reglink1,reglink2,reglink3,reglink4,reglink5,reglink6;
+var regtarget1,regtarget2,regtarget3,regtarget4,regtarget5,regtarget6;
+var p_image1,p_image2,p_image3,p_image4,p_image5,p_image6;
+var p_transition,p_pause,p_speed;
+var p_regkey;
+
+function ts(form){
+if(v!="n4"){
+
+
+p_posx=form.posx.value;
+p_posy=form.posy.value;
+p_reglink1=form.reglink1.value;
+p_regtarget1=form.regtarget1.value;
+p_reglink2=form.reglink2.value;
+p_regtarget2=form.regtarget2.value;
+p_reglink3=form.reglink3.value;
+p_regtarget3=form.regtarget3.value;
+p_reglink4=form.reglink4.value;
+p_regtarget4=form.regtarget4.value;
+p_reglink5=form.reglink5.value;
+p_regtarget5=form.regtarget5.value;
+p_reglink6=form.reglink6.value;
+p_regtarget6=form.regtarget6.value;
+
+p_transition=form.transition.value;
+p_pause=form.pause.value;
+p_speed=form.speed.value;
+p_regkey=form.regkey.value;
+
+gh(form);
+
+
+open("p_reveal","TestScript","resizable=yes,status=yes");
+}
+}
+function dh(form){
+form.hta.value="";
+}
+function gh(form){
+if(v!="n4"){
+
+var timage1=form.pimage1.value.substring(form.pimage1.value.lastIndexOf("\\")+1);
+if(form.pimage1.value=="")
+	p_image1=form.image1.value;
+else if(timage1!=form.image1.value){
+	okImg1(form);
+	p_image1=form.pimage1.value;
+	}
+else
+	p_image1=form.pimage1.value;
+var timage2=form.pimage2.value.substring(form.pimage2.value.lastIndexOf("\\")+1);
+if(form.pimage2.value=="")
+	p_image2=form.image2.value;
+else if(timage2!=form.image2.value){
+	okImg2(form);
+	p_image2=form.pimage2.value;
+	}
+else
+	p_image2=form.pimage2.value;
+var timage3=form.pimage3.value.substring(form.pimage3.value.lastIndexOf("\\")+1);
+if(form.pimage3.value=="")
+	p_image3=form.image3.value;
+else if(timage3!=form.image3.value){
+	okImg3(form);
+	p_image3=form.pimage3.value;
+	}
+else
+	p_image3=form.pimage3.value;
+var timage4=form.pimage4.value.substring(form.pimage4.value.lastIndexOf("\\")+1);
+if(form.pimage4.value=="")
+	p_image4=form.image4.value;
+else if(timage4!=form.image4.value){
+	okImg4(form);
+	p_image4=form.pimage4.value;
+	}
+else
+	p_image4=form.pimage4.value;
+var timage5=form.pimage5.value.substring(form.pimage5.value.lastIndexOf("\\")+1);
+if(form.pimage5.value=="")
+	p_image5=form.image5.value;
+else if(timage5!=form.image5.value){
+	okImg5(form);
+	p_image5=form.pimage5.value;
+	}
+else
+	p_image5=form.pimage5.value;
+var timage6=form.pimage6.value.substring(form.pimage6.value.lastIndexOf("\\")+1);
+if(form.pimage6.value=="")
+	p_image6=form.image6.value;
+else if(timage6!=form.image6.value){
+	okImg6(form);
+	p_image6=form.pimage6.value;
+	}
+else
+	p_image6=form.pimage6.value;
+
+
+
+
+
+form.hta.value="";
+var t="<script language=\"JavaScript\">\r\n";
+	t+="var author=\"www.dseffects.com\";\r\n";
+	t+="var posx=\""+form.posx.value+"\";\r\n";
+	t+="var posy=\""+form.posy.value+"\";\r\n";
+	t+="var image1=\""+form.image1.value+"\";\r\n";
+	t+="var reglink1=\""+form.reglink1.value+"\";\r\n";
+	t+="var regtarget1=\""+form.regtarget1.value+"\";\r\n";
+
+	t+="var image2=\""+form.image2.value+"\";\r\n";
+	t+="var reglink2=\""+form.reglink2.value+"\";\r\n";
+	t+="var regtarget2=\""+form.regtarget2.value+"\";\r\n";
+
+	t+="var image3=\""+form.image3.value+"\";\r\n";
+	t+="var reglink3=\""+form.reglink3.value+"\";\r\n";
+	t+="var regtarget3=\""+form.regtarget3.value+"\";\r\n";
+
+	t+="var image4=\""+form.image4.value+"\";\r\n";
+	t+="var reglink4=\""+form.reglink4.value+"\";\r\n";
+	t+="var regtarget4=\""+form.regtarget4.value+"\";\r\n";
+
+	t+="var image5=\""+form.image5.value+"\";\r\n";
+
+	t+="var reglink5=\""+form.reglink5.value+"\";\r\n";
+	t+="var regtarget5=\""+form.regtarget5.value+"\";\r\n";
+
+	t+="var image6=\""+form.image6.value+"\";\r\n";
+
+	t+="var reglink6=\""+form.reglink6.value+"\";\r\n";
+	t+="var regtarget6=\""+form.regtarget6.value+"\";\r\n";
+
+	t+="var transition=\""+form.transition.value+"\";\r\n";
+	t+="var pause=\""+form.pause.value+"\";\r\n";
+	t+="var speed=\""+form.speed.value+"\";\r\n";
+	t+="var regkey=\""+form.regkey.value+"\";\r\n";
+
+	t+="</script>\r\n";
+	t+="<script src=\"DS_Reveal.js\"></script>";
+form.hta.value=t;
+}
+}
+
+var noImg="Only JPEG (JPG) and GIF image files are supported.\r\nPlease select a different file.";
+var rem1="Remember to copy the file: ";
+var rem2="\r\ninto the same directory of your HTML page\r\nelse the script will not work";
+
+  function okImg1(form){
+  if(form.pimage1.value!=""){
+  	var t=form.pimage1.value;
+  	var ext=t.substring(t.lastIndexOf(".")+1);
+  	if(ext=="jpg" || ext=="gif"){form.image1.value=form.pimage1.value.substring(form.pimage1.value.lastIndexOf("\\")+1);}
+  	else{alert(noImg);return;}
+  }
+  alert(rem1+form.image1.value+rem2);
+  }
+   function okImg2(form){
+    if(form.pimage2.value!=""){
+    	var t=form.pimage2.value;
+    	var ext=t.substring(t.lastIndexOf(".")+1);
+    	if(ext=="jpg" || ext=="gif"){form.image2.value=form.pimage2.value.substring(form.pimage2.value.lastIndexOf("\\")+1);}
+    	else{alert(noImg);return;}
+    }
+    alert(rem1+form.image2.value+rem2);
+  }
+  function okImg3(form){
+    if(form.pimage3.value!=""){
+    	var t=form.pimage3.value;
+    	var ext=t.substring(t.lastIndexOf(".")+1);
+    	if(ext=="jpg" || ext=="gif"){form.image3.value=form.pimage3.value.substring(form.pimage3.value.lastIndexOf("\\")+1);}
+    	else{alert(noImg);return;}
+    }
+    alert(rem1+form.image3.value+rem2);
+  }
+  function okImg4(form){
+      if(form.pimage4.value!=""){
+      	var t=form.pimage4.value;
+      	var ext=t.substring(t.lastIndexOf(".")+1);
+      	if(ext=="jpg" || ext=="gif"){form.image4.value=form.pimage4.value.substring(form.pimage4.value.lastIndexOf("\\")+1);}
+      	else{alert(noImg);return;}
+      }
+      alert(rem1+form.image4.value+rem2);
+  }
+  function okImg5(form){
+      if(form.pimage5.value!=""){
+      	var t=form.pimage5.value;
+      	var ext=t.substring(t.lastIndexOf(".")+1);
+      	if(ext=="jpg" || ext=="gif"){form.image5.value=form.pimage5.value.substring(form.pimage5.value.lastIndexOf("\\")+1);}
+      	else{alert(noImg);return;}
+      }
+      alert(rem1+form.image5.value+rem2);
+  }
+  function okImg6(form){
+      if(form.pimage6.value!=""){
+      	var t=form.pimage6.value;
+      	var ext=t.substring(t.lastIndexOf(".")+1);
+      	if(ext=="jpg" || ext=="gif"){form.image6.value=form.pimage6.value.substring(form.pimage6.value.lastIndexOf("\\")+1);}
+      	else{alert(noImg);return;}
+      }
+      alert(rem1+form.image6.value+rem2);
+  }
+
+
+// End -->
+</SCRIPT>
+<STYLE TYPE="text/css">
+{FONT-FAMILY: helvetica; FONT-SIZE: 13px; FONT-WEIGHT: bold;}
+</STYLE>
+</head>
+<BODY BACKGROUND="../../images/bg1.gif" BGCOLOR="#295079" TEXT="#ffffff" VLINK="#ff8000" ALINK="#00ff00" LINK="#ffff00">
+<CENTER>
+<FONT COLOR="ffbf00" SIZE="+3"><B>DS Reveal</B></FONT><BR>
+<FONT COLOR="00ff00" SIZE="+2">Code Generator</FONT>
+<P><BR>
+<FORM ACTION="">
+<TABLE border=1>
+<tr>
+<td><FONT COLOR="ffff00">Image 1</FONT></td>
+   <td>
+   <table>
+   <tr>
+   <TD><FONT COLOR="ff0000">URL Link 1</font></td><td><FONT COLOR="ff0000">URL Target 1</font></td>
+   </tr>
+   <tr>
+      <td><input type="text" size="24" name="reglink1" value="" TITLE="Insert URL link"></td>
+      <td><input type="text" size="15" name="regtarget1" value="" TITLE="Insert URL target"></td>
+   </tr>
+   </table>
+   <table>
+   <tr>
+   <td>
+ 	   <input type="text" size="20" name="image1" value="pic1.jpg" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage1" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg1(this.form);" TITLE="Apply the image chosen with 'Browse'">
+	</td>
+    </tr>
+    </table>
+</td>
+</tr>
+</table>
+<BR>
+<TABLE border=1>
+<tr>
+<td><FONT COLOR="ffff00">Image 2</FONT></td>
+   <td>
+   <table>
+   <tr>
+   <TD><FONT COLOR="ff0000">URL Link 2</font></td><td><FONT COLOR="ff0000">URL Target 2</font></td>
+   </tr>
+   <tr>
+      <td><input type="text" size="24" name="reglink2" value="" TITLE="Insert URL link"></td>
+      <td><input type="text" size="15" name="regtarget2" value="" TITLE="Insert URL target"></td>
+   </tr>
+   </table>
+   <table>
+   <tr>
+   <td>
+ 	   <input type="text" size="20" name="image2" value="pic2.jpg" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage2" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg2(this.form);" TITLE="Apply the image chosen with 'Browse'">
+	</td>
+    </tr>
+    </table>
+</td>
+</tr>
+</table>
+<BR>
+<TABLE border=1>
+<tr>
+<td><FONT COLOR="ffff00">Image 3</FONT></td>
+   <td>
+   <table>
+   <tr>
+   <td><FONT COLOR="ff0000">URL Link 3</font></td><td><FONT COLOR="ff0000">URL Target 3</font></td>
+   </tr>
+   <tr>
+       <td><input type="text" size="24" name="reglink3" value="" TITLE="Insert URL link"></td>
+      <td><input type="text" size="15" name="regtarget3" value="" TITLE="Insert URL target"></td>
+   </tr>
+   </table>
+   <table>
+   <tr>
+   <td>
+ 	   <input type="text" size="20" name="image3" value="pic3.jpg" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage3" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg3(this.form);" TITLE="Apply the image chosen with 'Browse'">
+	</td>
+    </tr>
+    </table>
+</td>
+</tr>
+</table>
+<BR>
+<TABLE border=1>
+<tr>
+<td><FONT COLOR="ffff00">Image 4</FONT></td>
+   <td>
+   <table>
+   <tr>
+   <TD><FONT COLOR="ff0000">URL Link 4</font></td><td><FONT COLOR="ff0000">URL Target 4</font></td>
+   </tr>
+   <tr>
+       <td><input type="text" size="24" name="reglink4" value="" TITLE="Insert URL link"></td>
+      <td><input type="text" size="15" name="regtarget4" value="" TITLE="Insert URL target"></td>
+   </tr>
+   </table>
+   <table>
+   <tr>
+   <td>
+ 	   <input type="text" size="20" name="image4" value="" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage4" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg4(this.form);" TITLE="Apply the image chosen with 'Browse'">
+	</td>
+    </tr>
+    </table>
+</td>
+</tr>
+</table>
+<TABLE border=1>
+<tr>
+<td><FONT COLOR="ffff00">Image 5</FONT></td>
+   <td>
+   <table>
+   <tr>
+   <TD><FONT COLOR="ff0000">URL Link 5</font></td><td><FONT COLOR="ff0000">URL Target 5</font></td>
+   </tr>
+   <tr>
+      <td><input type="text" size="24" name="reglink5" value="" TITLE="Insert URL link"></td>
+      <td><input type="text" size="15" name="regtarget5" value="" TITLE="Insert URL target"></td>
+   </tr>
+   </table>
+   <table>
+   <tr>
+   <td>
+ 	   <input type="text" size="20" name="image5" value="" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage5" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg5(this.form);" TITLE="Apply the image chosen with 'Browse'">
+	</td>
+    </tr>
+    </table>
+</td>
+</tr>
+</table>
+<BR>
+
+<TABLE border=1>
+<tr>
+<td><FONT COLOR="ffff00">Image 6</FONT></td>
+   <td>
+   <table>
+   <tr>
+   <TD><FONT COLOR="ff0000">URL Link 6</font></td><td><FONT COLOR="ff0000">URL Target 6</font></td>
+   </tr>
+   <tr>
+      <td><input type="text" size="24" name="reglink6" value="" TITLE="Insert URL link"></td>
+      <td><input type="text" size="15" name="regtarget6" value="" TITLE="Insert URL target"></td>
+   </tr>
+   </table>
+   <table>
+   <tr>
+   <td>
+ 	   <input type="text" size="20" name="image6" value="" TITLE="Insert image's name">
+       <input type="file" size="1" name="pimage6" TITLE="Choose your image and then click 'Apply'" >
+       <input type="button" value="Apply" onMouseDown="javascript:okImg6(this.form);" TITLE="Apply the image chosen with 'Browse'">
+	</td>
+    </tr>
+    </table>
+</td>
+</tr>
+</table>
+<br>
+
+
+<table>
+<tr>
+    <td><FONT COLOR="ffff00">Horizontal position</FONT></td>
+	<td><input type="text" size="4" name="posx" value="10" TITLE="Insert horizontal position"></td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Vertical position</FONT></td>
+ 	<td><input type="text" size="4" name="posy" value="10" TITLE="Insert vertical position"></td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Transition</FONT></td>
+    <td>
+    <select name="transition">
+	    	<option value="0">Box in
+	    	<option value="1">Box out
+	    	<option value="2">Circle in
+	    	<option value="3">Circle out
+	    	<option value="4">Wipe up
+		    <option value="5">Wipe down
+		    <option value="6">Wipe right
+	    	<option value="7">Wipe left
+	    	<option value="8">Vertical blinds
+		    <option value="9">Horizontal blinds
+		    <option value="10">Checkerboard across
+	    	<option value="11">Checkerboard down
+	    	<option value="12">Random dissolve
+			<option value="13">Split vertical in
+		    <option value="14">Split vertical out
+	    	<option value="15">Split horizontal in
+	    	<option value="16">Split horizontal out
+	    	<option value="17">Strips left down
+	    	<option value="18">Strips left up
+	    	<option value="19">Strips right down
+		    <option value="20">Strips right up
+	    	<option value="21">Random bars horizontal
+	    	<option value="22">Random bars vertical
+	    	<option value="23" selected>Random
+    </select>
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Speed</FONT></td>
+    <td>
+    <select name="speed">
+    		<option value="1">1
+		    <option value="2" selected>2
+		    <option value="3">3
+	    	<option value="4">4
+	</select>
+    </td>
+</tr>
+<tr>
+    <td><FONT COLOR="ffff00">Pause</FONT></td>
+    <td>
+    <select name="pause">
+    		<option value="0">0
+    		<option value="1" selected>1
+		    <option value="2">2
+		    <option value="3">3
+	    	<option value="4">4
+	    	<option value="5">5
+	    	<option value="6">6
+    </select>
+    </td>
+</tr>
+<tr>
+   <TD><FONT COLOR="ff0000"><b>Registration Key</b></FONT></TD>
+   <TD><input type="text" size="30" name="regkey" value="" TITLE="Insert code to remove the credits"></TD>
+</TR>
+</TABLE>
+<P>
+The parameters in <FONT COLOR="ff0000"><B>red</B></FONT> are availables only in the registered version
+<P>
+<input type="Button" value="Test Script" onClick="ts(this.form);">
+<input type="Reset" value="Reset" onClick="dh(this.form);">
+<input type="Button" value="Generate HTML code" onClick="gh(this.form);">
+<input type="button" onClick="this.form.hta.focus();this.form.hta.select()" value="Select All" ><br>
+<BR>
+<textarea name="hta" Rows=11 Cols=50 TITLE="ctrl+c to copy, ctrl+v to paste"></textarea>
+<P>
+<CENTER>
+Copy and paste this HTML code in your HTML page and then copy<BR>
+the <FONT COLOR="7fff7f">DS_Reveal.js</FONT> file into the same directory of your HTML page.
+<P>
+<A HREF="DS_Reveal.html">Back</A>
+</P>
+<HR ALIGN="center" SIZE="2" WIDTH="90%">
+<FONT SIZE="-1">Copyright © DS Effects - All Rights Reserved</FONT>
+</FORM>
+</center>
+</body>
+</html>
